@@ -1,0 +1,10 @@
+# System monitoring logs
+*.log
+
+# Python generated files
+__pycache__/
+*.pyc
+
+# Local environment files
+.env
+.venv/
